@@ -36,7 +36,7 @@ Best wishes,
 
 Dominik
 ```
-Since then, membership has grown to about 850 members (Spring 2023). Over the thirty+ years of its existence, members have exchanged approximately sixty thousand messages about the academic study of early India.
+Since then, membership has grown to about 900 members (Winter 2026). Over the thirty+ years of its existence, members have exchanged approximately sixty thousand messages about the academic study of early India.
 
 The forum has a website at [https://indology.github.io](https://indology.github.io) that supports the online forum with information and assistance with joining. The forum is managed by a volunteer management committee.
 
