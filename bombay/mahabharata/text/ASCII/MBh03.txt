@@ -1,5 +1,5 @@
 % Mahabharata: Aranyakaparvan
-% Last updated: Mon Apr 11 2022
+% Last updated: Sun Dec 20 2026
 % Encoding: ASCII
 % Electronic text (C) Bhandarkar Oriental Research Institute,
 % Pune, India, 1999
@@ -1854,7 +1854,7 @@
 03026007c tavApadaM tv adya samIkSya rAmaM; satyavrataM dAzarathiM smarAmi
 03026008a sa cApi rAjA saha lakSmaNena; vane nivAsaM pitur eva zAsanAt
 03026008c dhanvI caran pArtha purA mayaiva; dRSTo girer RSyamUkasya sAnau
-03026009a sahasranetrapratimo mahAtmA; mayasya jeta namucez ca hantA
+03026009a sahasranetrapratimo mahAtmA; mayasya jetA namucez ca hantA
 03026009c pitur nidezAd anaghaH svadharmaM; vane vAsaM dAzarathiz cakAra
 03026010a sa cApi zakrasya samaprabhAvo; mahAnubhAvaH samareSv ajeyaH
 03026010c vihAya bhogAn acarad vaneSu; neze balasyeti cared adharmam

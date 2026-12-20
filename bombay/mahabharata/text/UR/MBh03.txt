@@ -1,5 +1,5 @@
 % Mahābhārata: Āraṇyakaparvan
-% Last updated: Mon Apr 11 2022
+% Last updated: Sun Dec 20 2026
 % Encoding: Unicode Roman
 % Electronic text (C) Bhandarkar Oriental Research Institute,
 % Pune, India, 1999
@@ -1854,7 +1854,7 @@
 03026007c tavāpadaṁ tv adya samīkṣya rāmaṁ; satyavrataṁ dāśarathiṁ smarāmi
 03026008a sa cāpi rājā saha lakṣmaṇena; vane nivāsaṁ pitur eva śāsanāt
 03026008c dhanvī caran pārtha purā mayaiva; dr̥ṣṭo girer r̥ṣyamūkasya sānau
-03026009a sahasranetrapratimo mahātmā; mayasya jeta namuceś ca hantā
+03026009a sahasranetrapratimo mahātmā; mayasya jetā namuceś ca hantā
 03026009c pitur nideśād anaghaḥ svadharmaṁ; vane vāsaṁ dāśarathiś cakāra
 03026010a sa cāpi śakrasya samaprabhāvo; mahānubhāvaḥ samareṣv ajeyaḥ
 03026010c vihāya bhogān acarad vaneṣu; neśe balasyeti cared adharmam
