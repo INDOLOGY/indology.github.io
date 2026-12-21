@@ -110,7 +110,7 @@ permalink: /external-resources/
 * [Muktabodha Digital Library](https://muktabodha.org)
 * [Resource Library for Dharmaśāstra Studies (U. Texas at Austin)](https://sites.utexas.edu/sanskrit/resources/dharmasastra/)
 * [Sanskrit Texts and Stotras](http://sanskrit.safire.com/Sanskrit.html)
-* [SARIT: Search and Retrieval of Indic Texts](https://wujastyk.github.io/SARIT-corpus/)
+* [SARIT: Search and Retrieval of Indic Texts](https://indology.github.io/SARIT-corpus/)
 * [Sri Lanka Tripitaka Project (AccessToInsight)](https://accesstoinsight.org/tipitaka/sltp/)
 * [Sutta Central](https://suttacentral.net/)
 * [The Gita Supersite (IIT Kanpur)](https://heritage.iitk.ac.in/gitasupersite)
